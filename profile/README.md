@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/brand-dot.png" width="72" height="72" alt="Lesofi brand dot">
+  <img src="https://raw.githubusercontent.com/lesofi/.github/main/assets/brand-dot.png" width="72" height="72" alt="Lesofi brand dot">
 
   # Lesofi
 
